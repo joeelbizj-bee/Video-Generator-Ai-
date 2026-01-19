@@ -1,0 +1,7 @@
+{
+  "name": "VeoFlow Video Generator",
+  "description": "A high-end cinematic video generation platform powered by Gemini Veo 3.1, featuring prompt enhancement, image-to-video capabilities, and real-time generation tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
